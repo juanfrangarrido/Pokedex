@@ -1,4 +1,3 @@
-[README.txt](https://github.com/user-attachments/files/24936130/README.txt)
 Pokédex Regional - Proyecto Programación Web
 
 Descripción del Proyecto
@@ -23,5 +22,5 @@ style.css: Estilos de la página de inicio.
 StylePokedex.css: Hoja de estilos principal con la lógica visual de la Pokédex y sus tipos.
 
 ## Visualización
-ParPara visualizar el proyecto correctamente, asegúrese de mantener todos los archivos en la misma carpeta raíz y abrir `index.html` y tener internet si no la API no se mostrara.
+ParPara visualizar el proyecto correctamente, asegúrese de mantener todos los archivos en la misma carpeta raíz y abrir index.html y tener internet si no la API no se mostrara.
 2026 - Proyecto Programación Web 1º DAM
