@@ -1,0 +1,1906 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pokédex Regional - Proyecto DAM</title>
+    <link rel="stylesheet" href="StylePokedex.css">
+</head>
+<body>
+
+    <header class="cabecera-web">
+        <h1 class="titulo-pokedex">¡Bienvenido a la Pokédex Regional!</h1>
+    </header>
+
+    <main class="contenedor-principal">
+        <div class="tablero-blanco">
+            <section id="lista-pokemon" class="rejilla-pokemon">
+                
+                <article class="tarjeta-pokemon">
+                    <div class="capa-imagen-planta">
+                        <img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/1.png" alt="Bulbasaur" class="pokemon-foto">
+                    </div>
+                    <div class="cuerpo-tarjeta">
+                        <span class="numero-pokedex">#001</span>
+                        <h2 class="nombre-pokemon">Bulbasaur</h2>
+                        <div class="etiquetas-tipo">
+                            <span class="tipo planta">Planta</span>
+                            <span class="tipo veneno">Veneno</span>
+                        </div>
+                    </div>
+                </article>
+                    <article class="tarjeta-pokemon">
+                    <div class="capa-imagen-planta">
+                        <img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/2.png" alt="Ivysaur" class="pokemon-foto">
+                    </div>
+                    <div class="cuerpo-tarjeta">
+                        <span class="numero-pokedex">#002</span>
+                        <h2 class="nombre-pokemon">IvySaur</h2>
+                        <div class="etiquetas-tipo">
+                            <span class="tipo planta">Planta</span>
+                            <span class="tipo veneno">Veneno</span>
+                        </div>
+                    </div>
+                </article>
+                <article class="tarjeta-pokemon">
+                    <div class="capa-imagen-planta">
+                        <img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/3.png" alt="Venusaur" class="pokemon-foto">
+                    </div>
+                    <div class="cuerpo-tarjeta">
+                        <span class="numero-pokedex">#003</span>
+                        <h2 class="nombre-pokemon">Venusaur</h2>
+                        <div class="etiquetas-tipo">
+                            <span class="tipo planta">Planta</span>
+                            <span class="tipo veneno">Veneno</span>
+                        </div>
+                    </div>
+                </article>
+                    <article class="tarjeta-pokemon">
+                        <div class="capa-imagen-fuego">
+                            <img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/4.png" alt="Charmander" class="pokemon-foto">
+                        </div>
+                        <div class="cuerpo-tarjeta">
+                            <span class="numero-pokedex">#004</span>
+                            <h2 class="nombre-pokemon">Charmander</h2>
+                            <div class="etiquetas-tipo">
+                                <span class="tipo fuego">Fuego</span>
+                            </div>
+                        </div>
+                    </article>
+                    <article class="tarjeta-pokemon">
+                        <div class="capa-imagen-fuego">
+                            <img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/5.png" alt="Charmeleon" class="pokemon-foto">
+                        </div>
+                        <div class="cuerpo-tarjeta">
+                            <span class="numero-pokedex">#005</span>
+                            <h2 class="nombre-pokemon">Charmeleon</h2>
+                            <div class="etiquetas-tipo">
+                                <span class="tipo fuego">Fuego</span>
+                            </div>
+                        </div>
+                    </article>
+                    <article class="tarjeta-pokemon">
+                        <div class="capa-imagen-fuego">
+                            <img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/6.png" alt="Charizard" class="pokemon-foto">
+                        </div>
+                        <div class="cuerpo-tarjeta">
+                            <span class="numero-pokedex">#006</span>
+                            <h2 class="nombre-pokemon">Charizard</h2>
+                            <div class="etiquetas-tipo">
+                                <span class="tipo fuego">Fuego</span>
+                                <span class="tipo volador">Volador</span>
+                        </div>
+                    </div>
+                </article>
+                <article class="tarjeta-pokemon">
+                    <div class="capa-imagen-agua">
+                            <img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/7.png" alt="Squirtle" class="pokemon-foto">
+                        </div>
+                        <div class="cuerpo-tarjeta">
+                            <span class="numero-pokedex">#007</span>
+                            <h2 class="nombre-pokemon">Squirtle</h2>
+                            <div class="etiquetas-tipo">
+                                <span class="tipo agua">Agua</span>
+                            </div>
+                    </div>
+                </article>
+                <article class="tarjeta-pokemon">
+                    <div class="capa-imagen-agua">
+                            <img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/8.png" alt="Wartortle" class="pokemon-foto">
+                        </div>
+                        <div class="cuerpo-tarjeta">
+                            <span class="numero-pokedex">#008</span>
+                            <h2 class="nombre-pokemon">Wartortle</h2>
+                            <div class="etiquetas-tipo">
+                                <span class="tipo agua">Agua</span>
+                            </div>
+                    </div>
+                </article>
+                <article class="tarjeta-pokemon">
+                     <div class="capa-imagen-agua">
+                            <img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/9.png" alt="Blastoise" class="pokemon-foto">
+                        </div>
+                        <div class="cuerpo-tarjeta">
+                            <span class="numero-pokedex">#009</span>
+                            <h2 class="nombre-pokemon">Blastoise</h2>
+                            <div class="etiquetas-tipo">
+                                <span class="tipo agua">Agua</span>
+                            </div>
+                        </div>
+                </article>
+                <article class="tarjeta-pokemon">
+                    <div class="capa-imagen-bicho">
+                            <img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/10.png" alt="Caterpie" class="pokemon-foto">
+                        </div>
+                        <div class="cuerpo-tarjeta">
+                            <span class="numero-pokedex">#010</span>
+                            <h2 class="nombre-pokemon">Caterpie</h2>
+                            <div class="etiquetas-tipo">
+                                <span class="tipo bicho">Bicho</span>
+                            </div>
+                    </div>
+                </article>
+                <article class="tarjeta-pokemon">
+                    <div class="capa-imagen-bicho">
+                            <img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/11.png" alt="Metapod" class="pokemon-foto">
+                        </div>
+                        <div class="cuerpo-tarjeta">
+                            <span class="numero-pokedex">#011</span>
+                            <h2 class="nombre-pokemon">Metapod</h2>
+                            <div class="etiquetas-tipo">
+                                <span class="tipo bicho">Bicho</span>
+                            </div>
+                    </div>
+                </article>
+                <article class="tarjeta-pokemon">
+                    <div class="capa-imagen-bicho">
+                            <img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/12.png" alt="Butterfree" class="pokemon-foto">
+                        </div>
+                        <div class="cuerpo-tarjeta">
+                            <span class="numero-pokedex">#012</span>
+                            <h2 class="nombre-pokemon">Butterfree</h2>
+                            <div class="etiquetas-tipo">
+                                <span class="tipo bicho">Bicho</span>
+                                <span class="tipo volador">Volador</span>
+                            </div>
+                    </div>
+                </article>
+                <article class="tarjeta-pokemon">
+                    <div class="capa-imagen-bicho">
+                            <img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/13.png" alt="Weedle" class="pokemon-foto">
+                        </div>
+                        <div class="cuerpo-tarjeta">
+                            <span class="numero-pokedex">#013</span>
+                            <h2 class="nombre-pokemon">Weedle</h2>
+                            <div class="etiquetas-tipo">
+                                <span class="tipo bicho">Bicho</span>
+                                <span class="tipo veneno">Veneno</span>
+                            </div>
+                    </div>
+                </article>
+                <article class="tarjeta-pokemon">
+                    <div class="capa-imagen-bicho">
+                            <img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/14.png" alt="Kakuna" class="pokemon-foto">
+                        </div>
+                        <div class="cuerpo-tarjeta">
+                            <span class="numero-pokedex">#014</span>
+                            <h2 class="nombre-pokemon">Kakuna</h2>
+                            <div class="etiquetas-tipo">
+                                <span class="tipo bicho">Bicho</span>
+                                <span class="tipo veneno">Veneno</span>
+                            </div>
+                    </div>
+                </article>
+                <article class="tarjeta-pokemon">
+                    <div class="capa-imagen-bicho">
+                            <img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/15.png" alt="Beedrill" class="pokemon-foto">
+                        </div>
+                        <div class="cuerpo-tarjeta">
+                            <span class="numero-pokedex">#015</span>
+                            <h2 class="nombre-pokemon">Beedrill</h2>
+                            <div class="etiquetas-tipo">
+                                <span class="tipo bicho">Bicho</span>
+                                <span class="tipo veneno">Veneno</span>
+                            </div>
+                    </div>
+                </article>
+                <article class="tarjeta-pokemon">
+                    <div class="capa-imagen-volador">
+                            <img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/16.png" alt="Pidgey" class="pokemon-foto">
+                        </div>
+                        <div class="cuerpo-tarjeta">
+                            <span class="numero-pokedex">#016</span>
+                            <h2 class="nombre-pokemon">Pidgey</h2>
+                            <div class="etiquetas-tipo">
+                                <span class="tipo normal">Normal</span>
+                                <span class="tipo volador">Volador</span>
+                            </div>
+                </div>
+                </article>
+                <article class="tarjeta-pokemon">
+                    <div class="capa-imagen-volador">
+                            <img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/17.png" alt="Pidgeotto" class="pokemon-foto">
+                        </div>
+                        <div class="cuerpo-tarjeta">
+                            <span class="numero-pokedex">#017</span>
+                            <h2 class="nombre-pokemon">Pidgeotto</h2>
+                            <div class="etiquetas-tipo">
+                                <span class="tipo normal">Normal</span>
+                                <span class="tipo volador">Volador</span>
+                            </div>
+                    </div>
+                </article>
+                <article class="tarjeta-pokemon">
+                    <div class="capa-imagen-volador">
+                            <img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/18.png" alt="Pidgeot" class="pokemon-foto">
+                        </div>
+                        <div class="cuerpo-tarjeta">
+                            <span class="numero-pokedex">#018</span>
+                            <h2 class="nombre-pokemon">Pidgeot</h2>
+                            <div class="etiquetas-tipo">
+                                <span class="tipo normal">Normal</span>
+                                <span class="tipo volador">Volador</span>
+                            </div>
+                    </div>
+                </article>
+                <article class="tarjeta-pokemon">
+                    <div class="capa-imagen-normal">
+                            <img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/19.png" alt="Rattata" class="pokemon-foto">
+                        </div>
+                        <div class="cuerpo-tarjeta">
+                            <span class="numero-pokedex">#019</span>
+                            <h2 class="nombre-pokemon">Rattata</h2>
+                            <div class="etiquetas-tipo">
+                                <span class="tipo normal">Normal</span>
+                            </div>
+                    </div>
+                </article>
+                <article class="tarjeta-pokemon">
+                    <div class="capa-imagen-normal">
+                            <img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/20.png" alt="Raticate" class="pokemon-foto">
+                        </div>
+                        <div class="cuerpo-tarjeta">
+                            <span class="numero-pokedex">#020</span>
+                            <h2 class="nombre-pokemon">Raticate</h2>
+                            <div class="etiquetas-tipo">
+                                <span class="tipo normal">Normal</span>
+                            </div>
+                    </div>
+                </article>
+                <article class="tarjeta-pokemon">
+                    <div class="capa-imagen-volador">
+                            <img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/21.png" alt="Spearow" class="pokemon-foto">
+                        </div>
+                        <div class="cuerpo-tarjeta">
+                            <span class="numero-pokedex">#021</span>
+                            <h2 class="nombre-pokemon">Spearow</h2>
+                            <div class="etiquetas-tipo">
+                                <span class="tipo normal">Normal</span>
+                                <span class="tipo volador">Volador</span>
+                            </div>
+                    </div>
+                </article>
+                <article class="tarjeta-pokemon">
+                    <div class="capa-imagen-volador">
+                            <img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/22.png" alt="Fearow" class="pokemon-foto">
+                        </div>
+                        <div class="cuerpo-tarjeta">
+                            <span class="numero-pokedex">#022</span>
+                            <h2 class="nombre-pokemon">Fearow</h2>
+                            <div class="etiquetas-tipo">
+                                <span class="tipo normal">Normal</span>
+                                <span class="tipo volador">Volador</span>
+                            </div>
+                    </div>
+                </article>
+                <article class="tarjeta-pokemon">
+                    <div class="capa-imagen-veneno">
+                            <img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/23.png" alt="Ekans" class="pokemon-foto">
+                        </div>
+                        <div class="cuerpo-tarjeta">
+                            <span class="numero-pokedex">#023</span>
+                            <h2 class="nombre-pokemon">Ekans</h2>
+                            <div class="etiquetas-tipo">
+                                <span class="tipo veneno">Veneno</span>
+                            </div>
+                    </div>
+                </article>
+                <article class="tarjeta-pokemon">
+                    <div class="capa-imagen-veneno">
+                            <img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/24.png" alt="Arbok" class="pokemon-foto">
+                        </div>
+                        <div class="cuerpo-tarjeta">
+                            <span class="numero-pokedex">#024</span>
+                            <h2 class="nombre-pokemon">Arbok</h2>
+                            <div class="etiquetas-tipo">
+                                <span class="tipo veneno">Veneno</span>
+                            </div>
+                    </div>
+                </article>
+                <article class="tarjeta-pokemon">
+                    <div class="capa-imagen-electrico">
+                            <img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/25.png" alt="Pikachu" class="pokemon-foto">
+                        </div>
+                        <div class="cuerpo-tarjeta">
+                            <span class="numero-pokedex">#025</span>
+                            <h2 class="nombre-pokemon">Pikachu</h2>
+                            <div class="etiquetas-tipo">
+                                <span class="tipo electrico">Eléctrico</span>
+                            </div>
+                    </div>
+                </article>
+                <article class="tarjeta-pokemon">
+                    <div class="capa-imagen-electrico">
+                            <img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/26.png" alt="Raichu" class="pokemon-foto">
+                        </div>
+                        <div class="cuerpo-tarjeta">
+                            <span class="numero-pokedex">#026</span>
+                            <h2 class="nombre-pokemon">Raichu</h2>
+                            <div class="etiquetas-tipo">
+                                <span class="tipo electrico">Eléctrico</span>
+                            </div>
+                    </div>
+                </article>
+                <article class="tarjeta-pokemon">
+                    <div class="capa-imagen-tierra">
+                            <img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/27.png" alt="Sandshrew" class="pokemon-foto">
+                        </div>
+                        <div class="cuerpo-tarjeta">
+                            <span class="numero-pokedex">#027</span>
+                            <h2 class="nombre-pokemon">Sandshrew</h2>
+                            <div class="etiquetas-tipo">
+                                <span class="tipo tierra">Tierra</span>
+                            </div>
+                    </div>
+                </article>
+                <article class="tarjeta-pokemon">
+                    <div class="capa-imagen-tierra">
+                            <img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/28.png" alt="Sandslash" class="pokemon-foto">
+                        </div>
+                        <div class="cuerpo-tarjeta">
+                            <span class="numero-pokedex">#028</span>
+                            <h2 class="nombre-pokemon">Sandslash</h2>
+                            <div class="etiquetas-tipo">
+                                <span class="tipo tierra">Tierra</span>
+                            </div>
+                    </div>
+                </article>
+                <article class="tarjeta-pokemon">
+                    <div class="capa-imagen-veneno">
+                            <img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/29.png" alt="Nidoran♀" class="pokemon-foto">
+                        </div>
+                        <div class="cuerpo-tarjeta">
+                            <span class="numero-pokedex">#029</span>
+                            <h2 class="nombre-pokemon">Nidoran♀</h2>
+                            <div class="etiquetas-tipo">
+                                <span class="tipo veneno">Veneno</span>
+                            </div>
+                    </div>
+                </article>
+                <article class="tarjeta-pokemon">
+                    <div class="capa-imagen-veneno">
+                            <img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/30.png" alt="Nidorina" class="pokemon-foto">
+                        </div>
+                        <div class="cuerpo-tarjeta">
+                            <span class="numero-pokedex">#030</span>
+                            <h2 class="nombre-pokemon">Nidorina</h2>
+                            <div class="etiquetas-tipo">
+                                <span class="tipo veneno">Veneno</span>
+                            </div>
+                    </div>
+                </article>
+                <article class="tarjeta-pokemon">
+                    <div class="capa-imagen-veneno">
+                            <img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/31.png" alt="Nidoqueen" class="pokemon-foto">
+                        </div>
+                        <div class="cuerpo-tarjeta">
+                            <span class="numero-pokedex">#031</span>
+                            <h2 class="nombre-pokemon">Nidoqueen</h2>
+                            <div class="etiquetas-tipo">
+                                <span class="tipo tierra">Tierra</span>
+                                <span class="tipo veneno">Veneno</span>
+                            </div>
+                    </div>
+                </article>
+                <article class="tarjeta-pokemon">
+                    <div class="capa-imagen-veneno">
+                            <img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/32.png" alt="Nidoran♂" class="pokemon-foto">
+                        </div>
+                        <div class="cuerpo-tarjeta">
+                            <span class="numero-pokedex">#032</span>
+                            <h2 class="nombre-pokemon">Nidoran♂</h2>
+                            <div class="etiquetas-tipo">
+                                <span class="tipo veneno">Veneno</span>
+                            </div>
+                    </div>
+                </article>
+                <article class="tarjeta-pokemon">
+                    <div class="capa-imagen-veneno">
+                            <img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/33.png" alt="Nidorino" class="pokemon-foto">
+                        </div>
+                        <div class="cuerpo-tarjeta">
+                            <span class="numero-pokedex">#033</span>
+                            <h2 class="nombre-pokemon">Nidorino</h2>
+                            <div class="etiquetas-tipo">
+                                <span class="tipo veneno">Veneno</span>
+                            </div>
+                    </div>
+                </article>
+                <article class="tarjeta-pokemon">
+                    <div class="capa-imagen-veneno">
+                            <img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/34.png" alt="Nidoking" class="pokemon-foto">
+                        </div>
+                        <div class="cuerpo-tarjeta">
+                            <span class="numero-pokedex">#034</span>
+                            <h2 class="nombre-pokemon">Nidoking</h2>
+                            <div class="etiquetas-tipo">
+                                <span class="tipo tierra">Tierra</span>
+                                <span class="tipo veneno">Veneno</span>
+                            </div>
+                    </div>
+                </article>
+                <article class="tarjeta-pokemon">
+                    <div class="capa-imagen-normal">
+                            <img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/35.png" alt="Clefairy" class="pokemon-foto">
+                        </div>
+                        <div class="cuerpo-tarjeta">
+                            <span class="numero-pokedex">#035</span>
+                            <h2 class="nombre-pokemon">Clefairy</h2>
+                            <div class="etiquetas-tipo">
+                                <span class="tipo normal">Normal</span>
+                            </div>
+                    </div>
+                </article>
+                <article class="tarjeta-pokemon">
+                    <div class="capa-imagen-normal">
+                            <img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/36.png" alt="Clefable" class="pokemon-foto">
+                        </div>
+                        <div class="cuerpo-tarjeta">
+                            <span class="numero-pokedex">#036</span>
+                            <h2 class="nombre-pokemon">Clefable</h2>
+                            <div class="etiquetas-tipo">
+                                <span class="tipo normal">Normal</span>
+                            </div>
+                    </div>
+                </article>
+                <article class="tarjeta-pokemon">
+                    <div class="capa-imagen-fuego">
+                            <img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/37.png" alt="Vulpix" class="pokemon-foto">
+                        </div>
+                        <div class="cuerpo-tarjeta">
+                            <span class="numero-pokedex">#037</span>
+                            <h2 class="nombre-pokemon">Vulpix</h2>
+                            <div class="etiquetas-tipo">
+                                <span class="tipo normal">Normal</span>
+                            </div>
+                    </div>
+                </article>
+                <article class="tarjeta-pokemon">
+                    <div class="capa-imagen-fuego">
+                            <img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/38.png" alt="Ninetales" class="pokemon-foto">
+                        </div>
+                        <div class="cuerpo-tarjeta">
+                            <span class="numero-pokedex">#038</span>
+                            <h2 class="nombre-pokemon">Ninetales</h2>
+                            <div class="etiquetas-tipo">
+                                <span class="tipo fuego">Fuego</span>
+                            </div>
+                    </div>
+                </article>
+                <article class="tarjeta-pokemon">
+                    <div class="capa-imagen-normal">
+                            <img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/39.png" alt="Jigglypuff" class="pokemon-foto">
+                        </div>
+                        <div class="cuerpo-tarjeta">
+                            <span class="numero-pokedex">#039</span>
+                            <h2 class="nombre-pokemon">Jigglypuff</h2>
+                            <div class="etiquetas-tipo">
+                                <span class="tipo normal">Normal</span>
+                                <span class="tipo hada">Hada</span>
+                            </div>
+                    </div>
+                </article>
+                <article class="tarjeta-pokemon">
+                    <div class="capa-imagen-normal">
+                            <img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/40.png" alt="Wigglytuff" class="pokemon-foto">
+                        </div>
+                        <div class="cuerpo-tarjeta">
+                            <span class="numero-pokedex">#040</span>
+                            <h2 class="nombre-pokemon">Wigglytuff</h2>
+                            <div class="etiquetas-tipo">
+                                <span class="tipo normal">Normal</span>
+                                <span class="tipo hada">Hada</span>
+                            </div>
+                    </div>
+                </article>
+                <article class="tarjeta-pokemon">
+                    <div class="capa-imagen-veneno">
+                            <img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/41.png" alt="Zubat" class="pokemon-foto">
+                        </div>
+                        <div class="cuerpo-tarjeta">
+                            <span class="numero-pokedex">#041</span>
+                            <h2 class="nombre-pokemon">Zubat</h2>
+                            <div class="etiquetas-tipo">
+                                <span class="tipo veneno">Veneno</span>
+                                <span class="tipo volador">Volador</span>
+                            </div>
+                    </div>
+                </article>
+                <article class="tarjeta-pokemon">
+                    <div class="capa-imagen-veneno">
+                            <img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/42.png" alt="Golbat" class="pokemon-foto">
+                        </div>
+                        <div class="cuerpo-tarjeta">
+                            <span class="numero-pokedex">#042</span>
+                            <h2 class="nombre-pokemon">Golbat</h2>
+                            <div class="etiquetas-tipo">
+                                <span class="tipo veneno">Veneno</span>
+                                <span class="tipo volador">Volador</span>
+                            </div>
+                    </div>
+                </article>
+                <article class="tarjeta-pokemon">
+                    <div class="capa-imagen-planta">
+                            <img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/43.png" alt="Oddish" class="pokemon-foto">
+                        </div>
+                        <div class="cuerpo-tarjeta">
+                            <span class="numero-pokedex">#043</span>
+                            <h2 class="nombre-pokemon">Oddish</h2>
+                            <div class="etiquetas-tipo">
+                                <span class="tipo planta">Planta</span>
+                                <span class="tipo veneno">Veneno</span>
+                            </div>
+                    </div>
+                </article>
+                <article class="tarjeta-pokemon">
+                    <div class="capa-imagen-planta">
+                            <img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/44.png" alt="Gloom" class="pokemon-foto">
+                        </div>
+                        <div class="cuerpo-tarjeta">
+                            <span class="numero-pokedex">#044</span>
+                            <h2 class="nombre-pokemon">Gloom</h2>
+                            <div class="etiquetas-tipo">
+                                <span class="tipo planta">Planta</span>
+                                <span class="tipo veneno">Veneno</span>
+                            </div>
+                    </div>
+                </article>
+                <article class="tarjeta-pokemon">
+                    <div class="capa-imagen-planta">
+                            <img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/45.png" alt="Vileplume" class="pokemon-foto">
+                        </div>
+                        <div class="cuerpo-tarjeta">
+                            <span class="numero-pokedex">#045</span>
+                            <h2 class="nombre-pokemon">Vileplume</h2>
+                            <div class="etiquetas-tipo">
+                                <span class="tipo planta">Planta</span>
+                                <span class="tipo veneno">Veneno</span>
+                            </div>
+                    </div>
+                </article>
+                <article class="tarjeta-pokemon">
+                    <div class="capa-imagen-bicho">
+                            <img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/46.png" alt="Paras" class="pokemon-foto">
+                        </div>
+                        <div class="cuerpo-tarjeta">
+                            <span class="numero-pokedex">#046</span>
+                            <h2 class="nombre-pokemon">Paras</h2>
+                            <div class="etiquetas-tipo">
+                                <span class="tipo bicho">Bicho</span>
+                                <span class="tipo planta">Planta</span>
+                            </div>
+                    </div>
+                </article>
+                <article class="tarjeta-pokemon">
+                    <div class="capa-imagen-bicho">
+                            <img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/47.png" alt="Parasect" class="pokemon-foto">
+                        </div>
+                        <div class="cuerpo-tarjeta">
+                            <span class="numero-pokedex">#047</span>
+                            <h2 class="nombre-pokemon">Parasect</h2>
+                            <div class="etiquetas-tipo">
+                                <span class="tipo bicho">Bicho</span>
+                                <span class="tipo planta">Planta</span>
+                            </div>
+                    </div>
+                </article>
+                <article class="tarjeta-pokemon">
+                    <div class="capa-imagen-bicho">
+                            <img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/48.png" alt="Venonat" class="pokemon-foto">
+                        </div>
+                        <div class="cuerpo-tarjeta">
+                            <span class="numero-pokedex">#048</span>
+                            <h2 class="nombre-pokemon">Venonat</h2>
+                            <div class="etiquetas-tipo">
+                                <span class="tipo bicho">Bicho</span>
+                                <span class="tipo veneno">Veneno</span>
+                            </div>
+                    </div>
+                </article>
+                <article class="tarjeta-pokemon">
+                    <div class="capa-imagen-bicho">
+                            <img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/49.png" alt="Venomoth" class="pokemon-foto">
+                    </div>
+                    <div class="cuerpo-tarjeta">
+                        <span class="numero-pokedex">#049</span>
+                        <h2 class="nombre-pokemon">Venomoth</h2>
+                        <div class="etiquetas-tipo">
+                            <span class="tipo bicho">Bicho</span>
+                            <span class="tipo veneno">Veneno</span>
+                        </div>
+                    </div>
+                </article>
+                <article class="tarjeta-pokemon">
+                    <div class="capa-imagen-tierra">
+                            <img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/50.png" alt="Diglett" class="pokemon-foto">
+                        </div>
+                        <div class="cuerpo-tarjeta">
+                            <span class="numero-pokedex">#050</span>
+                            <h2 class="nombre-pokemon">Diglett</h2>
+                            <div class="etiquetas-tipo">
+                                <span class="tipo tierra">Tierra</span>
+                            </div>
+                    </div>
+                </article>
+                <article class="tarjeta-pokemon">
+                    <div class="capa-imagen-tierra">
+                            <img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/51.png" alt="Dugtrio" class="pokemon-foto">
+                        </div>
+                        <div class="cuerpo-tarjeta">
+                            <span class="numero-pokedex">#051</span>
+                            <h2 class="nombre-pokemon">Dugtrio</h2>
+                            <div class="etiquetas-tipo">
+                                <span class="tipo tierra">Tierra</span>
+                            </div>
+                    </div>
+                </article>
+                <article class="tarjeta-pokemon">
+                    <div class="capa-imagen-normal">
+                            <img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/52.png" alt="Meowth" class="pokemon-foto">
+                        </div>
+                        <div class="cuerpo-tarjeta">
+                            <span class="numero-pokedex">#052</span>
+                            <h2 class="nombre-pokemon">Meowth</h2>
+                            <div class="etiquetas-tipo">
+                                <span class="tipo normal">Normal</span>
+                            </div>
+                    </div>
+                </article>
+                <article class="tarjeta-pokemon">
+                    <div class="capa-imagen-normal">
+                            <img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/53.png" alt="Persian" class="pokemon-foto">
+                        </div>
+                        <div class="cuerpo-tarjeta">
+                            <span class="numero-pokedex">#053</span>
+                            <h2 class="nombre-pokemon">Persian</h2>
+                            <div class="etiquetas-tipo">
+                                <span class="tipo normal">Normal</span>
+                            </div>
+                    </div>
+                </article>
+                <article class="tarjeta-pokemon">
+                    <div class="capa-imagen-agua">
+                            <img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/54.png" alt="Psyduck" class="pokemon-foto">
+                        </div>
+                        <div class="cuerpo-tarjeta">
+                            <span class="numero-pokedex">#054</span>
+                            <h2 class="nombre-pokemon">Psyduck</h2>
+                            <div class="etiquetas-tipo">
+                                <span class="tipo agua">Agua</span>
+                            </div>
+                    </div>
+                </article>
+                <article class="tarjeta-pokemon">
+                    <div class="capa-imagen-agua">
+                            <img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/55.png" alt="Golduck" class="pokemon-foto">
+                        </div>
+                        <div class="cuerpo-tarjeta">
+                            <span class="numero-pokedex">#055</span>
+                            <h2 class="nombre-pokemon">Golduck</h2>
+                            <div class="etiquetas-tipo">
+                                <span class="tipo agua">Agua</span>
+                            </div>
+                    </div>
+                </article>
+                <article class="tarjeta-pokemon">
+                    <div class="capa-imagen-lucha">
+                            <img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/56.png" alt="Mankey" class="pokemon-foto">
+                        </div>
+                        <div class="cuerpo-tarjeta">
+                            <span class="numero-pokedex">#056</span>
+                            <h2 class="nombre-pokemon">Mankey</h2>
+                            <div class="etiquetas-tipo">
+                                <span class="tipo lucha">Lucha</span>
+                            </div>
+                    </div>
+                </article>
+                <article class="tarjeta-pokemon">
+                    <div class="capa-imagen-lucha">
+                            <img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/57.png" alt="Primeape" class="pokemon-foto">
+                        </div>
+                        <div class="cuerpo-tarjeta">
+                            <span class="numero-pokedex">#057</span>
+                            <h2 class="nombre-pokemon">Primeape</h2>
+                            <div class="etiquetas-tipo">
+                                <span class="tipo lucha">Lucha</span>
+                            </div>
+                    </div>
+                </article>
+                <article class="tarjeta-pokemon">
+                    <div class="capa-imagen-fuego">
+                            <img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/58.png" alt="Growlithe" class="pokemon-foto">
+                        </div>
+                        <div class="cuerpo-tarjeta">
+                            <span class="numero-pokedex">#058</span>
+                            <h2 class="nombre-pokemon">Growlithe</h2>
+                            <div class="etiquetas-tipo">
+                                <span class="tipo fuego">Fuego</span>
+                            </div>
+                    </div>
+                </article>
+                <article class="tarjeta-pokemon">
+                    <div class="capa-imagen-fuego">
+                            <img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/59.png" alt="Arcanine" class="pokemon-foto">
+                    </div>
+                    <div class="cuerpo-tarjeta">
+                        <span class="numero-pokedex">#059</span>
+                        <h2 class="nombre-pokemon">Arcanine</h2>
+                        <div class="etiquetas-tipo">
+                            <span class="tipo fuego">Fuego</span>
+                        </div>
+                    </div>
+                </article>
+                <article class="tarjeta-pokemon">
+                    <div class="capa-imagen-agua">
+                            <img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/60.png" alt="Poliwag" class="pokemon-foto">
+                        </div>
+                        <div class="cuerpo-tarjeta">
+                            <span class="numero-pokedex">#060</span>
+                            <h2 class="nombre-pokemon">Poliwag</h2>
+                            <div class="etiquetas-tipo">
+                                <span class="tipo agua">Agua</span>
+                            </div>
+                    </div>
+                </article>
+                <article class="tarjeta-pokemon">
+                    <div class="capa-imagen-agua">
+                            <img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/61.png" alt="Poliwhirl" class="pokemon-foto">
+                    </div>
+                    <div class="cuerpo-tarjeta">
+                        <span class="numero-pokedex">#061</span>
+                        <h2 class="nombre-pokemon">Poliwhirl</h2>
+                        <div class="etiquetas-tipo">
+                            <span class="tipo agua">Agua</span>
+                        </div>
+                    </div>
+                </article>
+                <article class="tarjeta-pokemon">
+                    <div class="capa-imagen-agua">
+                            <img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/62.png" alt="Poliwrath" class="pokemon-foto">
+                        </div>
+                        <div class="cuerpo-tarjeta">
+                            <span class="numero-pokedex">#062</span>
+                            <h2 class="nombre-pokemon">Poliwrath</h2>
+                            <div class="etiquetas-tipo">
+                                <span class="tipo agua">Agua</span>
+                                <span class="tipo lucha">Lucha</span>
+                            </div>
+                    </div>
+                </article>
+                <article class="tarjeta-pokemon">
+                    <div class="capa-imagen-psiquico">
+                            <img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/63.png" alt="Abra" class="pokemon-foto">
+                        </div>
+                        <div class="cuerpo-tarjeta">
+                            <span class="numero-pokedex">#063</span>
+                            <h2 class="nombre-pokemon">Abra</h2>
+                            <div class="etiquetas-tipo">
+                                <span class="tipo psiquico">Psíquico</span>
+                            </div>
+                    </div>
+                </article>
+                <article class="tarjeta-pokemon">
+                    <div class="capa-imagen-psiquico">
+                            <img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/64.png" alt="Kadabra" class="pokemon-foto">
+                        </div>
+                        <div class="cuerpo-tarjeta">
+                            <span class="numero-pokedex">#064</span>
+                            <h2 class="nombre-pokemon">Kadabra</h2>
+                            <div class="etiquetas-tipo">
+                                <span class="tipo psiquico">Psíquico</span>
+                            </div>
+                    </div>  
+                </article>
+                <article class="tarjeta-pokemon">
+                    <div class="capa-imagen-psiquico">
+                            <img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/65.png" alt="Alakazam" class="pokemon-foto">
+                        </div>
+                        <div class="cuerpo-tarjeta">
+                            <span class="numero-pokedex">#065</span>
+                            <h2 class="nombre-pokemon">Alakazam</h2>
+                            <div class="etiquetas-tipo">
+                                <span class="tipo psiquico">Psíquico</span>
+                            </div>
+                    </div>
+                </article>
+                <article class="tarjeta-pokemon">
+                    <div class="capa-imagen-lucha">
+                            <img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/66.png" alt="Machop" class="pokemon-foto">
+                        </div>
+                        <div class="cuerpo-tarjeta">
+                            <span class="numero-pokedex">#066</span>
+                            <h2 class="nombre-pokemon">Machop</h2>
+                            <div class="etiquetas-tipo">
+                                <span class="tipo lucha">Lucha</span>
+                            </div>
+                    </div>
+                </article>
+                <article class="tarjeta-pokemon">
+                    <div class="capa-imagen-lucha">
+                            <img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/67.png" alt="Machoke" class="pokemon-foto">
+                        </div>
+                        <div class="cuerpo-tarjeta">
+                            <span class="numero-pokedex">#067</span>
+                            <h2 class="nombre-pokemon">Machoke</h2>
+                            <div class="etiquetas-tipo">
+                                <span class="tipo lucha">Lucha</span>
+                            </div>
+                    </div>
+                </article>
+                <article class="tarjeta-pokemon">
+                    <div class="capa-imagen-lucha">
+                            <img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/68.png" alt="Machamp" class="pokemon-foto">
+                        </div>
+                        <div class="cuerpo-tarjeta">
+                            <span class="numero-pokedex">#068</span>
+                            <h2 class="nombre-pokemon">Machamp</h2>
+                            <div class="etiquetas-tipo">
+                                <span class="tipo lucha">Lucha</span>
+                            </div>
+                    </div>
+                </article>
+                <article class="tarjeta-pokemon">
+                    <div class="capa-imagen-planta">
+                            <img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/69.png" alt="Bellsprout" class="pokemon-foto">
+                        </div>
+                        <div class="cuerpo-tarjeta">
+                            <span class="numero-pokedex">#069</span>
+                            <h2 class="nombre-pokemon">Bellsprout</h2>
+                            <div class="etiquetas-tipo">
+                                <span class="tipo planta">Planta</span>
+                                <span class="tipo veneno">Veneno</span>
+                            </div>
+                    </div>
+                </article>
+                <article class="tarjeta-pokemon">
+                    <div class="capa-imagen-planta">
+                            <img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/70.png" alt="Weepinbell" class="pokemon-foto">
+                        </div>
+                        <div class="cuerpo-tarjeta">
+                            <span class="numero-pokedex">#070</span>
+                            <h2 class="nombre-pokemon">Weepinbell</h2>
+                            <div class="etiquetas-tipo">
+                                <span class="tipo planta">Planta</span>
+                                <span class="tipo veneno">Veneno</span>
+                            </div>
+                    </div>
+                </article>
+                <article class="tarjeta-pokemon">
+                    <div class="capa-imagen-planta">
+                            <img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/71.png" alt="Victreebel" class="pokemon-foto">
+                        </div>
+                        <div class="cuerpo-tarjeta">
+                            <span class="numero-pokedex">#071</span>
+                            <h2 class="nombre-pokemon">Victreebel</h2>
+                            <div class="etiquetas-tipo">
+                                <span class="tipo planta">Planta</span>
+                                <span class="tipo veneno">Veneno</span>
+                            </div>
+                    </div>
+                </article>
+                <article class="tarjeta-pokemon">
+                    <div class="capa-imagen-agua">
+                            <img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/72.png" alt="Tentacool" class="pokemon-foto">
+                        </div>
+                        <div class="cuerpo-tarjeta">
+                            <span class="numero-pokedex">#072</span>
+                            <h2 class="nombre-pokemon">Tentacool</h2>
+                            <div class="etiquetas-tipo">
+                                <span class="tipo agua">Agua</span>
+                                <span class="tipo veneno">Veneno</span>
+                            </div>
+                    </div>
+                </article>
+                <article class="tarjeta-pokemon">
+                    <div class="capa-imagen-agua">
+                            <img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/73.png" alt="Tentacruel" class="pokemon-foto">
+                    </div>
+                    <div class="cuerpo-tarjeta">
+                        <span class="numero-pokedex">#073</span>
+                        <h2 class="nombre-pokemon">Tentacruel</h2>
+                        <div class="etiquetas-tipo">
+                            <span class="tipo agua">Agua</span>
+                            <span class="tipo veneno">Veneno</span>
+                        </div>
+                    </div>
+                </article>
+                <article class="tarjeta-pokemon">
+                    <div class="capa-imagen-roca">
+                            <img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/74.png" alt="Geodude" class="pokemon-foto">
+                        </div>
+                        <div class="cuerpo-tarjeta">
+                            <span class="numero-pokedex">#074</span>
+                            <h2 class="nombre-pokemon">Geodude</h2>
+                            <div class="etiquetas-tipo">
+                                <span class="tipo roca">Roca</span>
+                                <span class="tipo tierra">Tierra</span>
+                            </div>
+                    </div>
+                </article>
+                <article class="tarjeta-pokemon">
+                    <div class="capa-imagen-roca">
+                            <img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/75.png" alt="Graveler" class="pokemon-foto">
+                        </div>
+                        <div class="cuerpo-tarjeta">
+                            <span class="numero-pokedex">#075</span>
+                            <h2 class="nombre-pokemon">Graveler</h2>
+                            <div class="etiquetas-tipo">
+                                <span class="tipo roca">Roca</span>
+                                <span class="tipo tierra">Tierra</span>
+                            </div>
+                    </div>
+                </article>
+                <article class="tarjeta-pokemon">
+                    <div class="capa-imagen-roca">
+                            <img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/76.png" alt="Golem" class="pokemon-foto">
+                        </div>
+                        <div class="cuerpo-tarjeta">
+                            <span class="numero-pokedex">#076</span>
+                            <h2 class="nombre-pokemon">Golem</h2>
+                            <div class="etiquetas-tipo">
+                                <span class="tipo roca">Roca</span>
+                                <span class="tipo tierra">Tierra</span>
+                            </div>
+                    </div>  
+                </article>
+                <article class="tarjeta-pokemon">
+                    <div class="capa-imagen-fuego">
+                            <img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/77.png" alt="Ponyta" class="pokemon-foto">
+                        </div>
+                        <div class="cuerpo-tarjeta">
+                            <span class="numero-pokedex">#077</span>
+                            <h2 class="nombre-pokemon">Ponyta</h2>
+                            <div class="etiquetas-tipo">
+                                <span class="tipo fuego">Fuego</span>
+                            </div>
+                    </div>
+                </article>
+                <article class="tarjeta-pokemon">
+                    <div class="capa-imagen-fuego">
+                            <img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/78.png" alt="Rapidash" class="pokemon-foto">
+                        </div>
+                        <div class="cuerpo-tarjeta">
+                            <span class="numero-pokedex">#078</span>
+                            <h2 class="nombre-pokemon">Rapidash</h2>
+                            <div class="etiquetas-tipo">
+                                <span class="tipo fuego">Fuego</span>
+                            </div>
+                    </div>
+                </article>
+                <article class="tarjeta-pokemon">
+                    <div class="capa-imagen-agua">
+                            <img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/79.png" alt="Slowpoke" class="pokemon-foto">
+                        </div>
+                        <div class="cuerpo-tarjeta">
+                            <span class="numero-pokedex">#079</span>
+                            <h2 class="nombre-pokemon">Slowpoke</h2>
+                            <div class="etiquetas-tipo">
+                                <span class="tipo agua">Agua</span>
+                                <span class="tipo psiquico">Psíquico</span>
+                            </div>
+                    </div>
+                </article>
+                <article class="tarjeta-pokemon">
+                    <div class="capa-imagen-agua">
+                            <img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/80.png" alt="Slowbro" class="pokemon-foto">
+                        </div>
+                        <div class="cuerpo-tarjeta">
+                            <span class="numero-pokedex">#080</span>
+                            <h2 class="nombre-pokemon">Slowbro</h2>
+                            <div class="etiquetas-tipo">
+                                <span class="tipo agua">Agua</span>
+                                <span class="tipo psiquico">Psíquico</span>
+                            </div>
+                    </div>
+                </article>
+                <article class="tarjeta-pokemon">
+                    <div class="capa-imagen-acero">
+                            <img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/81.png" alt="Magnemite" class="pokemon-foto">
+                        </div>
+                        <div class="cuerpo-tarjeta">
+                            <span class="numero-pokedex">#081</span>
+                            <h2 class="nombre-pokemon">Magnemite</h2>
+                            <div class="etiquetas-tipo">
+                                <span class="tipo acero">Acero</span>
+                                <span class="tipo electrico">Eléctrico</span>
+                            </div>
+                    </div>
+                </article>
+                <article class="tarjeta-pokemon">
+                    <div class="capa-imagen-acero">
+                            <img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/82.png" alt="Magneton" class="pokemon-foto">
+                        </div>
+                        <div class="cuerpo-tarjeta">
+                            <span class="numero-pokedex">#082</span>
+                            <h2 class="nombre-pokemon">Magneton</h2>
+                            <div class="etiquetas-tipo">
+                                <span class="tipo acero">Acero</span>
+                                <span class="tipo electrico">Eléctrico</span>
+                            </div>
+                    </div>
+                </article>
+                <article class="tarjeta-pokemon">
+                    <div class="capa-imagen-normal">
+                            <img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/83.png" alt="Farfetch'd" class="pokemon-foto">
+                        </div>
+                        <div class="cuerpo-tarjeta">
+                            <span class="numero-pokedex">#083</span>
+                            <h2 class="nombre-pokemon">Farfetch'd</h2>
+                            <div class="etiquetas-tipo">
+                                <span class="tipo normal">Normal</span>
+                                <span class="tipo volador">Volador</span>
+                            </div>
+                    </div>
+                </article>
+                <article class="tarjeta-pokemon">
+                    <div class="capa-imagen-normal">
+                            <img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/84.png" alt="Doduo" class="pokemon-foto">
+                        </div>
+                        <div class="cuerpo-tarjeta">
+                            <span class="numero-pokedex">#084</span>
+                            <h2 class="nombre-pokemon">Doduo</h2>
+                            <div class="etiquetas-tipo">
+                                <span class="tipo normal">Normal</span>
+                                <span class="tipo volador">Volador</span>
+                            </div>
+                    </div>
+                </article>
+                <article class="tarjeta-pokemon">
+                    <div class="capa-imagen-normal">
+                            <img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/85.png" alt="Dodrio" class="pokemon-foto">
+                        </div>
+                        <div class="cuerpo-tarjeta">
+                            <span class="numero-pokedex">#085</span>
+                            <h2 class="nombre-pokemon">Dodrio</h2>
+                            <div class="etiquetas-tipo">
+                                <span class="tipo normal">Normal</span>
+                                <span class="tipo volador">Volador</span>
+                            </div>
+                    </div>
+                </article>
+                <article class="tarjeta-pokemon">
+                    <div class="capa-imagen-agua">
+                            <img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/86.png" alt="Seel" class="pokemon-foto">
+                        </div>
+                        <div class="cuerpo-tarjeta">
+                            <span class="numero-pokedex">#086</span>
+                            <h2 class="nombre-pokemon">Seel</h2>
+                            <div class="etiquetas-tipo">
+                                <span class="tipo agua">Agua</span>
+                            </div>
+                    </div>
+                </article>
+                <article class="tarjeta-pokemon">
+                    <div class="capa-imagen-agua">
+                            <img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/87.png" alt="Dewgong" class="pokemon-foto">
+                        </div>
+                        <div class="cuerpo-tarjeta">
+                            <span class="numero-pokedex">#087</span>
+                            <h2 class="nombre-pokemon">Dewgong</h2>
+                            <div class="etiquetas-tipo">
+                                <span class="tipo agua">Agua</span>
+                                <span class="tipo hielo">Hielo</span>
+                            </div>
+                    </div>
+                </article>
+                <article class="tarjeta-pokemon">
+                    <div class="capa-imagen-veneno">
+                            <img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/88.png" alt="Grimer" class="pokemon-foto">
+                        </div>
+                        <div class="cuerpo-tarjeta">
+                            <span class="numero-pokedex">#088</span>
+                            <h2 class="nombre-pokemon">Grimer</h2>
+                            <div class="etiquetas-tipo">
+                                <span class="tipo veneno">Veneno</span>
+                            </div>
+                    </div>
+                </article>
+                <article class="tarjeta-pokemon">
+                    <div class="capa-imagen-veneno">
+                            <img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/89.png" alt="Muk" class="pokemon-foto">
+                        </div>
+                        <div class="cuerpo-tarjeta">
+                            <span class="numero-pokedex">#089</span>
+                            <h2 class="nombre-pokemon">Muk</h2>
+                            <div class="etiquetas-tipo">
+                                <span class="tipo veneno">Veneno</span>
+                            </div>
+                    </div>
+                </article>
+                <article class="tarjeta-pokemon">
+                    <div class="capa-imagen-agua">
+                            <img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/90.png" alt="Shellder" class="pokemon-foto">
+                        </div>
+                        <div class="cuerpo-tarjeta">
+                            <span class="numero-pokedex">#090</span>
+                            <h2 class="nombre-pokemon">Shellder</h2>
+                            <div class="etiquetas-tipo">
+                                <span class="tipo roca">Roca</span>
+                                <span class="tipo agua">Agua</span>
+                            </div>
+                    </div>
+                </article>
+                <article class="tarjeta-pokemon">
+                    <div class="capa-imagen-agua">
+                            <img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/91.png" alt="Cloyster" class="pokemon-foto">
+                        </div>
+                        <div class="cuerpo-tarjeta">
+                            <span class="numero-pokedex">#091</span>
+                            <h2 class="nombre-pokemon">Cloyster</h2>
+                            <div class="etiquetas-tipo">
+                                <span class="tipo roca">Roca</span>
+                                <span class="tipo agua">Agua</span>
+                            </div>
+                    </div>
+                </article>
+                <article class="tarjeta-pokemon">
+                    <div class="capa-imagen-fantasma">
+                            <img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/92.png" alt="Gastly" class="pokemon-foto">
+                        </div>
+                        <div class="cuerpo-tarjeta">
+                            <span class="numero-pokedex">#092</span>
+                            <h2 class="nombre-pokemon">Gastly</h2>
+                            <div class="etiquetas-tipo">
+                                <span class="tipo fantasma">Fantasma</span>
+                                <span class="tipo veneno">Veneno</span>
+                            </div>
+                    </div>
+                </article>
+                <article class="tarjeta-pokemon">
+                    <div class="capa-imagen-fantasma">
+                            <img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/93.png" alt="Haunter" class="pokemon-foto">
+                        </div>
+                        <div class="cuerpo-tarjeta">
+                            <span class="numero-pokedex">#093</span>
+                            <h2 class="nombre-pokemon">Haunter</h2>
+                            <div class="etiquetas-tipo">
+                                <span class="tipo fantasma">Fantasma</span>
+                                <span class="tipo veneno">Veneno</span>
+                            </div>
+                    </div>
+                </article>
+                <article class="tarjeta-pokemon">
+                    <div class="capa-imagen-fantasma">
+                            <img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/94.png" alt="Gengar" class="pokemon-foto">
+                        </div>
+                        <div class="cuerpo-tarjeta">
+                            <span class="numero-pokedex">#094</span>
+                            <h2 class="nombre-pokemon">Gengar</h2>
+                            <div class="etiquetas-tipo">
+                                <span class="tipo fantasma">Fantasma</span>
+                                <span class="tipo veneno">Veneno</span>
+                            </div>
+                    </div>
+                </article>
+                <article class="tarjeta-pokemon">
+                    <div class="capa-imagen-roca">
+                            <img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/95.png" alt="Onix" class="pokemon-foto">
+                        </div>
+                        <div class="cuerpo-tarjeta">
+                            <span class="numero-pokedex">#095</span>
+                            <h2 class="nombre-pokemon">Onix</h2>
+                            <div class="etiquetas-tipo">
+                                <span class="tipo roca">Roca</span>
+                                <span class="tipo tierra">Tierra</span>
+                            </div>
+                    </div>
+                </article>
+                <article class="tarjeta-pokemon">
+                    <div class="capa-imagen-psiquico">
+                            <img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/96.png" alt="Drowzee" class="pokemon-foto">
+                        </div>
+                        <div class="cuerpo-tarjeta">
+                            <span class="numero-pokedex">#096</span>
+                            <h2 class="nombre-pokemon">Drowzee</h2>
+                            <div class="etiquetas-tipo">
+                                <span class="tipo psiquico">Psíquico</span>
+                            </div>
+                    </div>
+                </article>
+                <article class="tarjeta-pokemon">
+                    <div class="capa-imagen-psiquico">
+                            <img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/97.png" alt="Hypno" class="pokemon-foto">
+                        </div>
+                        <div class="cuerpo-tarjeta">
+                            <span class="numero-pokedex">#097</span>
+                            <h2 class="nombre-pokemon">Hypno</h2>
+                            <div class="etiquetas-tipo">
+                                <span class="tipo psiquico">Psíquico</span>
+                            </div>
+                    </div>
+                </article>
+                <article class="tarjeta-pokemon">
+                    <div class="capa-imagen-agua">
+                            <img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/98.png" alt="Krabby" class="pokemon-foto">
+                        </div>
+                        <div class="cuerpo-tarjeta">
+                            <span class="numero-pokedex">#098</span>
+                            <h2 class="nombre-pokemon">Krabby</h2>
+                            <div class="etiquetas-tipo">
+                                <span class="tipo agua">Agua</span>
+                            </div>
+                    </div>
+                </article>
+                <article class="tarjeta-pokemon">
+                    <div class="capa-imagen-agua">
+                            <img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/99.png" alt="Kingler" class="pokemon-foto">
+                        </div>
+                        <div class="cuerpo-tarjeta">
+                            <span class="numero-pokedex">#099</span>
+                            <h2 class="nombre-pokemon">Kingler</h2>
+                            <div class="etiquetas-tipo">
+                                <span class="tipo agua">Agua</span>
+                            </div>
+                    </div>
+                </article>
+                <article class="tarjeta-pokemon">
+                    <div class="capa-imagen-electrico">
+                            <img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/100.png" alt="Voltorb" class="pokemon-foto">
+                        </div>
+                        <div class="cuerpo-tarjeta">
+                            <span class="numero-pokedex">#100</span>
+                            <h2 class="nombre-pokemon">Voltorb</h2>
+                            <div class="etiquetas-tipo">
+                                <span class="tipo electrico">Eléctrico</span>
+                            </div>
+                        </div>
+                </article>
+                <article class="tarjeta-pokemon">
+                    <div class="capa-imagen-electrico">
+                            <img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/101.png" alt="Electrode" class="pokemon-foto">
+                        </div>
+                        <div class="cuerpo-tarjeta">
+                            <span class="numero-pokedex">#101</span>
+                            <h2 class="nombre-pokemon">Electrode</h2>
+                            <div class="etiquetas-tipo">
+                                <span class="tipo electrico">Eléctrico</span>
+                            </div>
+                    </div>
+                </article>
+                <article class="tarjeta-pokemon">
+                    <div class="capa-imagen-planta">
+                            <img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/102.png" alt="Exeggcute" class="pokemon-foto">
+                        </div>
+                        <div class="cuerpo-tarjeta">
+                            <span class="numero-pokedex">#102</span>
+                            <h2 class="nombre-pokemon">Exeggcute</h2>
+                            <div class="etiquetas-tipo">
+                                <span class="tipo planta">Planta</span>
+                                <span class="tipo psiquico">Psíquico</span>
+                            </div>
+                    </div>
+                </article>
+                <article class="tarjeta-pokemon">
+                    <div class="capa-imagen-planta">
+                            <img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/103.png" alt="Exeggutor" class="pokemon-foto">
+                        </div>
+                        <div class="cuerpo-tarjeta">
+                            <span class="numero-pokedex">#103</span>
+                            <h2 class="nombre-pokemon">Exeggutor</h2>
+                            <div class="etiquetas-tipo">
+                                <span class="tipo planta">Planta</span>
+                                <span class="tipo psiquico">Psíquico</span>
+                            </div>
+                    </div>
+                </article>
+                <article class="tarjeta-pokemon">
+                    <div class="capa-imagen-tierra">
+                            <img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/104.png" alt="Cubone" class="pokemon-foto">
+                        </div>
+                        <div class="cuerpo-tarjeta">
+                            <span class="numero-pokedex">#104</span>
+                            <h2 class="nombre-pokemon">Cubone</h2>
+                            <div class="etiquetas-tipo">
+                                <span class="tipo tierra">Tierra</span>
+                            </div>
+                    </div>
+                </article>
+                <article class="tarjeta-pokemon">
+                    <div class="capa-imagen-tierra">
+                            <img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/105.png" alt="Marowak" class="pokemon-foto">
+                        </div>
+                        <div class="cuerpo-tarjeta">
+                            <span class="numero-pokedex">#105</span>
+                            <h2 class="nombre-pokemon">Marowak</h2>
+                            <div class="etiquetas-tipo">
+                                <span class="tipo tierra">Tierra</span>
+                            </div>
+                    </div>
+                </article>
+                <article class="tarjeta-pokemon">
+                    <div class="capa-imagen-lucha">
+                            <img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/106.png" alt="Hitmonlee" class="pokemon-foto">
+                        </div>
+                        <div class="cuerpo-tarjeta">
+                            <span class="numero-pokedex">#106</span>
+                            <h2 class="nombre-pokemon">Hitmonlee</h2>
+                            <div class="etiquetas-tipo">
+                                <span class="tipo lucha">Lucha</span>
+                            </div>
+                    </div>
+                </article>
+                <article class="tarjeta-pokemon">
+                    <div class="capa-imagen-lucha">
+                            <img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/107.png" alt="Hitmonchan" class="pokemon-foto">
+                        </div>
+                        <div class="cuerpo-tarjeta">
+                            <span class="numero-pokedex">#107</span>
+                            <h2 class="nombre-pokemon">Hitmonchan</h2>
+                            <div class="etiquetas-tipo">
+                                <span class="tipo lucha">Lucha</span>
+                            </div>
+                    </div>
+                </article>
+                <article class="tarjeta-pokemon">
+                    <div class="capa-imagen-psiquico">
+                            <img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/108.png" alt="Lickitung" class="pokemon-foto">
+                        </div>
+                        <div class="cuerpo-tarjeta">
+                            <span class="numero-pokedex">#108</span>
+                            <h2 class="nombre-pokemon">Lickitung</h2>
+                            <div class="etiquetas-tipo">
+                                <span class="tipo psiquico">Psíquico</span>
+                            </div>
+                    </div>
+                </article>
+                <article class="tarjeta-pokemon">
+                    <div class="capa-imagen-veneno">
+                            <img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/109.png" alt="Koffing" class="pokemon-foto">
+                        </div>
+                        <div class="cuerpo-tarjeta">
+                            <span class="numero-pokedex">#109</span>
+                            <h2 class="nombre-pokemon">Koffing</h2>
+                            <div class="etiquetas-tipo">
+                                <span class="tipo veneno">Veneno</span>
+                            </div>
+                    </div>
+                </article>
+                <article class="tarjeta-pokemon">
+                    <div class="capa-imagen-veneno">
+                            <img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/110.png" alt="Weezing" class="pokemon-foto">
+                        </div>
+                        <div class="cuerpo-tarjeta">
+                            <span class="numero-pokedex">#110</span>
+                            <h2 class="nombre-pokemon">Weezing</h2>
+                            <div class="etiquetas-tipo">
+                                <span class="tipo veneno">Veneno</span>
+                            </div>
+                    </div>
+                </article>
+                <article class="tarjeta-pokemon">
+                    <div class="capa-imagen-roca">
+                            <img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/111.png" alt="Rhyhorn" class="pokemon-foto">
+                        </div>
+                        <div class="cuerpo-tarjeta">
+                            <span class="numero-pokedex">#111</span>
+                            <h2 class="nombre-pokemon">Rhyhorn</h2>
+                            <div class="etiquetas-tipo">
+                                <span class="tipo tierra">Tierra</span>
+                                <span class="tipo roca">Roca</span>
+                            </div>
+                    </div>
+                </article>
+                <article class="tarjeta-pokemon">
+                    <div class="capa-imagen-roca">
+                            <img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/112.png" alt="Rhydon" class="pokemon-foto">
+                        </div>
+                        <div class="cuerpo-tarjeta">
+                            <span class="numero-pokedex">#112</span>
+                            <h2 class="nombre-pokemon">Rhydon</h2>
+                            <div class="etiquetas-tipo">
+                                <span class="tipo tierra">Tierra</span>
+                                <span class="tipo roca">Roca</span>
+                            </div>
+                    </div>
+                </article>
+                <article class="tarjeta-pokemon">
+                    <div class="capa-imagen-normal">
+                            <img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/113.png" alt="Chansey" class="pokemon-foto">
+                        </div>
+                        <div class="cuerpo-tarjeta">
+                            <span class="numero-pokedex">#113</span>
+                            <h2 class="nombre-pokemon">Chansey</h2>
+                            <div class="etiquetas-tipo">
+                                <span class="tipo normal">Normal</span>
+                            </div>
+                    </div>
+                </article>
+                <article class="tarjeta-pokemon">
+                    <div class="capa-imagen-planta">
+                            <img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/114.png" alt="Tangela" class="pokemon-foto">
+                        </div>
+                        <div class="cuerpo-tarjeta">
+                            <span class="numero-pokedex">#114</span>
+                            <h2 class="nombre-pokemon">Tangela</h2>
+                            <div class="etiquetas-tipo">
+                                <span class="tipo planta">Planta</span>
+                            </div>
+                    </div>
+                </article>
+                <article class="tarjeta-pokemon">
+                    <div class="capa-imagen-normal">
+                            <img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/115.png" alt="Kangaskhan" class="pokemon-foto">
+                        </div>
+                        <div class="cuerpo-tarjeta">
+                            <span class="numero-pokedex">#115</span>
+                            <h2 class="nombre-pokemon">Kangaskhan</h2>
+                            <div class="etiquetas-tipo">
+                                <span class="tipo normal">Normal</span>
+                            </div>
+                    </div>
+                </article>
+                <article class="tarjeta-pokemon">
+                    <div class="capa-imagen-agua">
+                            <img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/116.png" alt="Horsea" class="pokemon-foto">
+                        </div>
+                        <div class="cuerpo-tarjeta">
+                            <span class="numero-pokedex">#116</span>
+                            <h2 class="nombre-pokemon">Horsea</h2>
+                            <div class="etiquetas-tipo">
+                                <span class="tipo agua">Agua</span>
+                            </div>
+                    </div>
+                </article>
+                <article class="tarjeta-pokemon">
+                    <div class="capa-imagen-agua">
+                            <img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/117.png" alt="Seadra" class="pokemon-foto">
+                        </div>
+                        <div class="cuerpo-tarjeta">
+                            <span class="numero-pokedex">#117</span>
+                            <h2 class="nombre-pokemon">Seadra</h2>
+                            <div class="etiquetas-tipo">
+                                <span class="tipo agua">Agua</span>
+                            </div>
+                    </div>
+                </article>
+                <article class="tarjeta-pokemon">
+                    <div class="capa-imagen-agua">
+                            <img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/118.png" alt="Goldeen" class="pokemon-foto">
+                        </div>
+                        <div class="cuerpo-tarjeta">
+                            <span class="numero-pokedex">#118</span>
+                            <h2 class="nombre-pokemon">Goldeen</h2>
+                            <div class="etiquetas-tipo">
+                                <span class="tipo agua">Agua</span>
+                            </div>
+                    </div>
+                </article>
+                <article class="tarjeta-pokemon">
+                    <div class="capa-imagen-agua">
+                            <img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/119.png" alt="Seaking" class="pokemon-foto">
+                        </div>
+                        <div class="cuerpo-tarjeta">
+                            <span class="numero-pokedex">#119</span>
+                            <h2 class="nombre-pokemon">Seaking</h2>
+                            <div class="etiquetas-tipo">
+                                <span class="tipo agua">Agua</span>
+                            </div>
+                    </div>
+                </article>
+                <article class="tarjeta-pokemon">
+                    <div class="capa-imagen-agua">
+                            <img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/120.png" alt="Staryu" class="pokemon-foto">
+                        </div>
+                        <div class="cuerpo-tarjeta">
+                            <span class="numero-pokedex">#120</span>
+                            <h2 class="nombre-pokemon">Staryu</h2>
+                            <div class="etiquetas-tipo">
+                                <span class="tipo agua">Agua</span>
+                            </div>
+                    </div>
+                </article>
+                <article class="tarjeta-pokemon">
+                    <div class="capa-imagen-agua">
+                            <img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/121.png" alt="Starmie" class="pokemon-foto">
+                        </div>
+                        <div class="cuerpo-tarjeta">
+                            <span class="numero-pokedex">#121</span>
+                            <h2 class="nombre-pokemon">Starmie</h2>
+                            <div class="etiquetas-tipo">
+                                <span class="tipo agua">Agua</span>
+                                <span class="tipo psiquico">Psíquico</span>
+                            </div>
+                    </div>
+                </article>
+                <article class="tarjeta-pokemon">
+                    <div class="capa-imagen-psiquico">
+                            <img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/122.png" alt="Mr. Mime" class="pokemon-foto">
+                        </div>
+                        <div class="cuerpo-tarjeta">
+                            <span class="numero-pokedex">#122</span>
+                            <h2 class="nombre-pokemon">Mr. Mime</h2>
+                            <div class="etiquetas-tipo">
+                                <span class="tipo psiquico">Psíquico</span>
+                            </div>
+                    </div>
+                </article>
+                <article class="tarjeta-pokemon">
+                    <div class="capa-imagen-planta">
+                            <img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/123.png" alt="Scyther" class="pokemon-foto">
+                        </div>
+                        <div class="cuerpo-tarjeta">
+                            <span class="numero-pokedex">#123</span>
+                            <h2 class="nombre-pokemon">Scyther</h2>
+                            <div class="etiquetas-tipo">
+                                <span class="tipo bicho">Bicho</span>
+                                <span class="tipo volador">Volador</span>
+                            </div>
+                    </div>
+                </article>
+                <article class="tarjeta-pokemon">
+                    <div class="capa-imagen-hielo">
+                            <img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/124.png" alt="Jynx" class="pokemon-foto">
+                        </div>
+                        <div class="cuerpo-tarjeta">
+                            <span class="numero-pokedex">#124</span>
+                            <h2 class="nombre-pokemon">Jynx</h2>
+                            <div class="etiquetas-tipo">
+                                <span class="tipo hielo">Hielo</span>
+                                <span class="tipo psiquico">Psíquico</span>
+                            </div>
+                    </div>
+                </article>
+                <article class="tarjeta-pokemon">
+                    <div class="capa-imagen-electrico">
+                            <img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/125.png" alt="Electabuzz" class="pokemon-foto">
+                        </div>
+                        <div class="cuerpo-tarjeta">
+                            <span class="numero-pokedex">#125</span>
+                            <h2 class="nombre-pokemon">Electabuzz</h2>
+                            <div class="etiquetas-tipo">
+                                <span class="tipo electrico">Eléctrico</span>
+                            </div>
+                    </div>
+                </article>
+                <article class="tarjeta-pokemon">
+                    <div class="capa-imagen-fuego">
+                            <img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/126.png" alt="Magmar" class="pokemon-foto">
+                        </div>
+                        <div class="cuerpo-tarjeta">
+                            <span class="numero-pokedex">#126</span>
+                            <h2 class="nombre-pokemon">Magmar</h2>
+                            <div class="etiquetas-tipo">
+                                <span class="tipo fuego">Fuego</span>
+                            </div>
+                    </div>
+                </article>
+                <article class="tarjeta-pokemon">
+                    <div class="capa-imagen-roca">
+                            <img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/127.png" alt="Pinsir" class="pokemon-foto">
+                        </div>
+                        <div class="cuerpo-tarjeta">
+                            <span class="numero-pokedex">#127</span>
+                            <h2 class="nombre-pokemon">Pinsir</h2>
+                            <div class="etiquetas-tipo">
+                                <span class="tipo roca">Roca</span>
+                            </div>
+                    </div>
+                </article>
+                <article class="tarjeta-pokemon">
+                    <div class="capa-imagen-normal">
+                            <img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/128.png" alt="Tauros" class="pokemon-foto">
+                        </div>
+                        <div class="cuerpo-tarjeta">
+                            <span class="numero-pokedex">#128</span>
+                            <h2 class="nombre-pokemon">Tauros</h2>
+                            <div class="etiquetas-tipo">
+                                <span class="tipo normal">Normal</span>
+                            </div>
+                    </div>
+                </article>
+                <article class="tarjeta-pokemon">
+                    <div class="capa-imagen-agua">
+                            <img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/129.png" alt="Magikarp" class="pokemon-foto">
+                        </div>
+                        <div class="cuerpo-tarjeta">
+                            <span class="numero-pokedex">#129</span>
+                            <h2 class="nombre-pokemon">Magikarp</h2>
+                            <div class="etiquetas-tipo">
+                                <span class="tipo agua">Agua</span>
+                            </div>
+                    </div>
+                </article>
+                <article class="tarjeta-pokemon">
+                    <div class="capa-imagen-agua">
+                            <img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/130.png" alt="Gyarados" class="pokemon-foto">
+                        </div>
+                        <div class="cuerpo-tarjeta">
+                            <span class="numero-pokedex">#130</span>
+                            <h2 class="nombre-pokemon">Gyarados</h2>
+                            <div class="etiquetas-tipo">
+                                <span class="tipo agua">Agua</span>
+                                <span class="tipo volador">Volador</span>
+                            </div>
+                    </div>
+                </article>
+                <article class="tarjeta-pokemon">
+                    <div class="capa-imagen-agua">
+                            <img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/131.png" alt="Lapras" class="pokemon-foto">
+                        </div>
+                        <div class="cuerpo-tarjeta">
+                            <span class="numero-pokedex">#131</span>
+                            <h2 class="nombre-pokemon">Lapras</h2>
+                        <div class="etiquetas-tipo">
+                                <span class="tipo agua">Agua</span>
+                                <span class="tipo hielo">Hielo</span>
+                        </div>
+                        </div>
+                </article>
+                <article class="tarjeta-pokemon">
+                    <div class="capa-imagen-normal">
+                            <img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/132.png" alt="Ditto" class="pokemon-foto">
+                        </div>
+                        <div class="cuerpo-tarjeta">
+                            <span class="numero-pokedex">#132</span>
+                            <h2 class="nombre-pokemon">Ditto</h2>
+                            <div class="etiquetas-tipo">
+                                <span class="tipo normal">Normal</span>
+                            </div>
+                    </div>
+                </article>
+                <article class="tarjeta-pokemon">
+                    <div class="capa-imagen-normal">
+                            <img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/133.png" alt="Eevee" class="pokemon-foto">
+                        </div>
+                        <div class="cuerpo-tarjeta">
+                            <span class="numero-pokedex">#133</span>
+                            <h2 class="nombre-pokemon">Eevee</h2>
+                            <div class="etiquetas-tipo">
+                                <span class="tipo normal">Normal</span>
+                            </div>
+                    </div>
+                </article>
+                <article class="tarjeta-pokemon">
+                    <div class="capa-imagen-agua">
+                            <img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/134.png" alt="Vaporeon" class="pokemon-foto">
+                        </div>
+                        <div class="cuerpo-tarjeta">
+                            <span class="numero-pokedex">#134</span>
+                            <h2 class="nombre-pokemon">Vaporeon</h2>
+                            <div class="etiquetas-tipo">
+                                <span class="tipo agua">Agua</span>
+                            </div>
+                    </div>
+                </article>
+                <article class="tarjeta-pokemon">
+                    <div class="capa-imagen-electrico">
+                            <img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/135.png" alt="Jolteon" class="pokemon-foto">
+                        </div>
+                        <div class="cuerpo-tarjeta">
+                            <span class="numero-pokedex">#135</span>
+                            <h2 class="nombre-pokemon">Jolteon</h2>
+                            <div class="etiquetas-tipo">
+                                <span class="tipo electrico">Eléctrico</span>
+                            </div>
+                    </div>
+                </article>
+                <article class="tarjeta-pokemon">
+                    <div class="capa-imagen-fuego">
+                            <img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/136.png" alt="Flareon" class="pokemon-foto">
+                        </div>
+                        <div class="cuerpo-tarjeta">
+                            <span class="numero-pokedex">#136</span>
+                            <h2 class="nombre-pokemon">Flareon</h2>
+                            <div class="etiquetas-tipo">
+                                <span class="tipo fuego">Fuego</span>
+                            </div>
+                    </div>
+                </article>
+                <article class="tarjeta-pokemon">
+                    <div class="capa-imagen-normal">
+                            <img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/137.png" alt="Porygon" class="pokemon-foto">
+                        </div>
+                        <div class="cuerpo-tarjeta">
+                            <span class="numero-pokedex">#137</span>
+                            <h2 class="nombre-pokemon">Porygon</h2>
+                            <div class="etiquetas-tipo">
+                                <span class="tipo normal">Normal</span>
+                            </div>
+                    </div>
+                </article>
+                <article class="tarjeta-pokemon">
+                    <div class="capa-imagen-agua">
+                            <img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/138.png" alt="Omanyte" class="pokemon-foto">
+                        </div>
+                        <div class="cuerpo-tarjeta">
+                            <span class="numero-pokedex">#138</span>
+                            <h2 class="nombre-pokemon">Omanyte</h2>
+                            <div class="etiquetas-tipo">
+                                <span class="tipo roca">Roca</span>
+                                <span class="tipo agua">Agua</span>
+                            </div>
+                    </div>
+                </article>
+                <article class="tarjeta-pokemon">
+                    <div class="capa-imagen-agua">
+                            <img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/139.png" alt="Omastar" class="pokemon-foto">
+                        </div>
+                        <div class="cuerpo-tarjeta">
+                            <span class="numero-pokedex">#139</span>
+                            <h2 class="nombre-pokemon">Omastar</h2>
+                            <div class="etiquetas-tipo">
+                                <span class="tipo roca">Roca</span>
+                                <span class="tipo agua">Agua</span>
+                            </div>
+                    </div>
+                </article>
+                <article class="tarjeta-pokemon">
+                    <div class="capa-imagen-roca">
+                            <img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/140.png" alt="Kabuto" class="pokemon-foto">
+                        </div>
+                        <div class="cuerpo-tarjeta">
+                            <span class="numero-pokedex">#140</span>
+                            <h2 class="nombre-pokemon">Kabuto</h2>
+                            <div class="etiquetas-tipo">
+                                <span class="tipo roca">Roca</span>
+                                <span class="tipo agua">Agua</span>
+                            </div>
+                    </div>
+                </article>
+                <article class="tarjeta-pokemon">
+                    <div class="capa-imagen-roca">
+                            <img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/141.png" alt="Kabutops" class="pokemon-foto">
+                        </div>
+                        <div class="cuerpo-tarjeta">
+                            <span class="numero-pokedex">#141</span>
+                            <h2 class="nombre-pokemon">Kabutops</h2>
+                            <div class="etiquetas-tipo">
+                                <span class="tipo roca">Roca</span>
+                                <span class="tipo agua">Agua</span>
+                            </div>
+                    </div>
+                </article>
+                <article class="tarjeta-pokemon">
+                    <div class="capa-imagen-volador">
+                            <img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/142.png" alt="Aerodactyl" class="pokemon-foto">
+                        </div>
+                        <div class="cuerpo-tarjeta">
+                            <span class="numero-pokedex">#142</span>
+                            <h2 class="nombre-pokemon">Aerodactyl</h2>
+                            <div class="etiquetas-tipo">
+                                <span class="tipo roca">Roca</span>
+                                <span class="tipo volador">Volador</span>
+                            </div>
+                    </div>
+                </article>
+                <article class="tarjeta-pokemon">
+                    <div class="capa-imagen-normal">
+                            <img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/143.png" alt="Snorlax" class="pokemon-foto">
+                        </div>
+                        <div class="cuerpo-tarjeta">
+                            <span class="numero-pokedex">#143</span>
+                            <h2 class="nombre-pokemon">Snorlax</h2>
+                            <div class="etiquetas-tipo">
+                                <span class="tipo normal">Normal</span>
+                            </div>
+                    </div>
+                </article>
+                <article class="tarjeta-pokemon">
+                    <div class="capa-imagen-hielo">
+                            <img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/144.png" alt="Articuno" class="pokemon-foto">
+                        </div>
+                        <div class="cuerpo-tarjeta">
+                            <span class="numero-pokedex">#144</span>
+                            <h2 class="nombre-pokemon">Articuno</h2>
+                            <div class="etiquetas-tipo">
+                                <span class="tipo hielo">Hielo</span>
+                                <span class="tipo volador">Volador</span>
+                            </div>
+                    </div>
+                </article>
+                <article class="tarjeta-pokemon">
+                    <div class="capa-imagen-electrico">
+                            <img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/145.png" alt="Zapdos" class="pokemon-foto">
+                        </div>
+                        <div class="cuerpo-tarjeta">
+                            <span class="numero-pokedex">#145</span>
+                            <h2 class="nombre-pokemon">Zapdos</h2>
+                            <div class="etiquetas-tipo">
+                                <span class="tipo electrico">Eléctrico</span>
+                                <span class="tipo volador">Volador</span>
+                            </div>
+                    </div>
+                </article>
+                <article class="tarjeta-pokemon">
+                    <div class="capa-imagen-fuego">
+                            <img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/146.png" alt="Moltres" class="pokemon-foto">
+                        </div>
+                        <div class="cuerpo-tarjeta">
+                            <span class="numero-pokedex">#146</span>
+                            <h2 class="nombre-pokemon">Moltres</h2>
+                            <div class="etiquetas-tipo">
+                                <span class="tipo fuego">Fuego</span>
+                                <span class="tipo volador">Volador</span>
+                            </div>
+                    </div>
+                </article>
+                <article class="tarjeta-pokemon">
+                    <div class="capa-imagen-dragon">
+                            <img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/147.png" alt="Dratini" class="pokemon-foto">
+                        </div>
+                        <div class="cuerpo-tarjeta">
+                            <span class="numero-pokedex">#147</span>
+                            <h2 class="nombre-pokemon">Dratini</h2>
+                            <div class="etiquetas-tipo">
+                                <span class="tipo dragon">Dragón</span>
+                            </div>
+                    </div>
+                </article>
+                <article class="tarjeta-pokemon">
+                    <div class="capa-imagen-dragon">
+                            <img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/148.png" alt="Dragonair" class="pokemon-foto">
+                        </div>
+                        <div class="cuerpo-tarjeta">
+                            <span class="numero-pokedex">#148</span>
+                            <h2 class="nombre-pokemon">Dragonair</h2>
+                            <div class="etiquetas-tipo">
+                                <span class="tipo dragon">Dragón</span>
+                            </div>
+                    </div>
+                </article>
+                <article class="tarjeta-pokemon">
+                    <div class="capa-imagen-dragon">
+                            <img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/149.png" alt="Dragonite" class="pokemon-foto">
+                        </div>
+                        <div class="cuerpo-tarjeta">
+                            <span class="numero-pokedex">#149</span>
+                            <h2 class="nombre-pokemon">Dragonite</h2>
+                            <div class="etiquetas-tipo">
+                                <span class="tipo dragon">Dragón</span>
+                                <span class="tipo volador">Volador</span>
+                            </div>
+                    </div>
+                </article>
+                <article class="tarjeta-pokemon">
+                    <div class="capa-imagen-psiquico">
+                            <img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/150.png" alt="Mewtwo" class="pokemon-foto">
+                        </div>
+                        <div class="cuerpo-tarjeta">
+                            <span class="numero-pokedex">#150</span>
+                            <h2 class="nombre-pokemon">Mewtwo</h2>
+                            <div class="etiquetas-tipo">
+                                <span class="tipo psiquico">Psíquico</span>
+                            </div>
+                    </div>
+                </article>
+                <article class="tarjeta-pokemon">
+                    <div class="capa-imagen-psiquico">
+                            <img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/151.png" alt="Mew" class="pokemon-foto">
+                        </div>
+                        <div class="cuerpo-tarjeta">
+                            <span class="numero-pokedex">#151</span>
+                            <h2 class="nombre-pokemon">Mew</h2>
+                            <div class="etiquetas-tipo">
+                                <span class="tipo psiquico">Psíquico</span>
+                            </div>
+                    </div>
+            </section>
+        </div>
+    </main>
+
+    <footer class="pie-pagina">
+        <p>&copy; 2026 - Proyecto Programación Web 1º DAM</p>
+    </footer>
+
+</body>
+</html>

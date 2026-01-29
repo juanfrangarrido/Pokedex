@@ -1,0 +1,315 @@
+@import url('https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap');
+
+/* --- RESET Y BASE --- */
+body {
+    margin: 0;
+    padding: 0;
+    font-family: 'Press Start 2P', cursive;
+    background: #222 url("FondoKanto.png") no-repeat center center fixed;
+    background-size: cover;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+/* --- HEADER --- */
+.cabecera-web {
+    padding: 40px 20px;
+    text-align: center;
+}
+
+.titulo-pokedex {
+    color: #ffcb05;
+    text-shadow: 4px 4px 0px #3c5aa6;
+    font-size: 1.4rem;
+}
+
+/* --- ESTILO BUSCADOR AÑADIDO --- */
+.buscador-container {
+    text-align: center;
+    margin-bottom: 20px;
+}
+#buscador {
+    font-family: 'Press Start 2P', cursive;
+    padding: 10px;
+    width: 80%;
+    max-width: 400px;
+    border: 4px solid #333;
+}
+
+.contenedor-principal {
+    display: flex;
+    justify-content: center;
+    padding: 20px;
+}
+
+.tablero-blanco {
+    background-color: rgba(255, 255, 255, 0.92);
+    border: 6px solid #333;
+    border-radius: 20px;
+    width: 100%;
+    max-width: 1100px;
+    padding: 40px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+}
+
+.rejilla-pokemon {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+}
+
+.tarjeta-pokemon {
+    background: white;
+    border: 4px solid #444;
+    border-radius: 10px;
+    overflow: hidden;
+    text-align: center;
+    transition: transform 0.2s;
+    /* AÑADIDO: Soporte para brillo y posición */
+    position: relative; 
+}
+
+/* ANIMACIONES DE ZOOM AÑADIDAS */
+.tarjeta-pokemon:hover {
+    transform: scale(1.1); /* Zoom más notable */
+    border-color: #ffcb05;
+    z-index: 10;
+}
+
+/* EFECTO BRILLO AÑADIDO */
+.tarjeta-pokemon::after {
+    content: "";
+    position: absolute;
+    top: 0; left: -100%; width: 50%; height: 100%;
+    background: linear-gradient(90deg, transparent, rgba(255,255,255,0.4), transparent);
+}
+.tarjeta-pokemon:hover::after {
+    left: 150%;
+    transition: 0.5s;
+}
+
+.capa-imagen {
+    background-color: #f5f5f5;
+    padding: 25px;
+}
+
+.capa-imagen-planta {
+    background-image: url("https://images.wikidexcdn.net/mwuploads/wikidex/7/73/latest/20080906104643/Bosque_Crecido.png");
+    padding: 25px;
+    width: auto;
+    height: auto;
+}
+
+.capa-imagen-fuego {
+    background-image: url("https://static.wikia.nocookie.net/pokemon-rol-ffl/images/4/4d/Volcano_by_susiron-d63klah.png/revision/latest?cb=20160406171747&path-prefix=es");
+    padding: 25px;
+    width: auto;
+    height: auto;
+}
+
+.capa-imagen-agua {
+    background-image: url("https://img.freepik.com/foto-gratis/agua-estilo-anime_23-2151080295.jpg?semt=ais_hybrid&w=740&q=80");
+    padding: 25px;
+    width: auto;
+    height: auto;
+}
+.capa-imagen-bicho {
+    background-image: url("https://e1.pxfuel.com/desktop-wallpaper/340/343/desktop-wallpaper-the-pokemon-world-rp-pokemon-forest-background.jpg");
+    padding: 25px;
+    width: auto;
+    height: auto;
+}
+
+.capa-imagen-volador {
+    background-image: url("https://images.wikidexcdn.net/mwuploads/wikidex/thumb/8/8a/latest/20230915175049/Vista_de_Noroteo_EP.png/800px-Vista_de_Noroteo_EP.png");
+    padding: 25px;
+    width: auto;
+    height: auto;
+}
+
+.capa-imagen-normal{
+    background-image: url("https://i.pinimg.com/736x/a1/3c/8b/a13c8bd8f5ea68e51cc382f9cb106725.jpg");
+    padding: 25px;
+    width: auto;
+    height: auto;
+}
+
+.capa-imagen-veneno {
+    background-image: url("https://e1.pxfuel.com/desktop-wallpaper/732/598/desktop-wallpaper-poison-pokemon-type.jpg");
+    padding: 25px;
+    width: auto;
+    height: auto;
+}
+
+.capa-imagen-electrico {
+    background-image: url("https://img.freepik.com/vector-gratis/efecto-zoom-fondo-gradiente_23-2149737547.jpg?semt=ais_hybrid&w=740&q=80");
+    padding: 25px;
+    width: auto;
+    height: auto;
+}
+
+.capa-imagen-tierra {
+    background-image: url("https://wallpapers.com/images/hd/pokemon-stadium-1920-x-1080-wallpaper-5jqhzoix03ax1czu.jpg");
+    padding: 25px;
+    width: auto;
+    height: auto;
+}
+
+.capa-imagen-psiquico {
+    background-image: url("https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgTnzxh2nHZsOVsB07W3AAYdBav41Jmg_WjUlouP1iTOp2tq-y1_bf58Pvk-97vXk1F38tE_wvIGrFgzQ_1yNDCzA3B-HH22039E0IbvsJV7ObNQGlKqvqcX-B1WZpfR83xl1rqTYZZAkN9/s16000-rw/capa-ps%25C3%25ADquico.png");
+    padding: 25px;
+    width: auto;
+    height: auto;
+}
+
+.capa-imagen-lucha {
+    background-image: url("https://images.wikidexcdn.net/mwuploads/wikidex/thumb/4/42/latest/20240627002239/Fondo_del_movimiento_compi_de_Coro.png/190px-Fondo_del_movimiento_compi_de_Coro.png");
+    padding: 25px;
+    width: auto;
+    height: auto;
+}
+
+.capa-imagen-roca {
+    background-image: url("https://i.pinimg.com/736x/49/d9/07/49d907a8cba89b0f6911b20b49c43e61.jpg");
+    padding: 25px;
+    width: auto;
+    height: auto;
+}
+
+.capa-imagen-acero {
+    background-image: url("https://easycdn.es/1/imagenes/pokemaster_328047.png");
+    padding: 25px;
+    width: auto;
+    height: auto;
+}
+
+.capa-imagen-fantasma {
+    background-image: url("https://i.pinimg.com/736x/af/99/c5/af99c512a10f251da36fe36dbc436d7b.jpg");
+    padding: 25px;
+    width: auto;
+    height: auto;
+}
+
+.capa-imagen-hielo {
+    background-image: url("https://img.freepik.com/vector-gratis/paisaje-invierno-diseno-plano_23-2148725786.jpg?semt=ais_hybrid&w=740&q=80");
+    padding: 25px;
+    width: auto;
+    height: auto;
+}
+
+.capa-imagen-dragon {
+    background-image: url("https://wallpapercave.com/wp/wp1892446.jpg");
+    padding: 25px;
+    width: auto;
+    height: auto;
+}
+
+.capa-imagen img {
+    width: 170px;
+    /* AÑADIDO: Transición para que el zoom de la tarjeta afecte la imagen suave */
+    transition: transform 0.3s;
+}
+
+.cuerpo-tarjeta {
+    padding: 20px;
+}
+
+.numero-pokedex {
+    color: #888;
+    font-size: 0.7rem;
+}
+
+.pokemon-foto {
+    width: 175px;
+    height: 175px;
+    display: center;
+}
+
+.nombre-pokemon {
+    font-size: 0.9rem;
+    margin: 10px 0;
+    color: #333;
+}
+
+.etiquetas-tipo {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+}
+
+.tipo {
+    padding: 6px 10px;
+    border-radius: 4px;
+    font-size: 0.5rem;
+    color: white;
+}
+
+.planta { background: #78C850; }
+.veneno { background: #A040A0; }
+.fuego  { background: #F08030; }
+.agua   { background: #6890F0; }
+.volador { background: #A890F0; }
+.normal { background: #A8A878; }
+.electrico { background: #F8D030; }
+.hielo { background: #98D8D8; }
+.roca { background: #B8A038; }
+.tierra { background: #E0C068; }
+.lucha { background: #C03028; }
+.siniestro { background: #705848; }
+.psiquico { background: #F85888; }
+.bicho { background: #A8B820; }
+.fantasma { background: #705898; }
+.acero { background: #B8B8D0; }
+.dragon { background: #7038F8; }
+
+.pie-pagina {
+    background-color: #333;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    font-size: 0.6rem;
+    border-top: 4px solid #ffcb05;
+}
+
+.tarjeta-pokemon {
+    animation: entradaCartas 0.6s ease-out;
+}
+
+@keyframes entradaCartas {
+    from { opacity: 0; transform: translateY(20px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+
+#buscador:focus {
+    border-color: #ffcb05;
+    box-shadow: 0 0 15px rgba(255, 203, 5, 0.6);
+    background-color: #fffde7;
+    transition: all 0.3s ease;
+}
+
+.tipo {
+    text-shadow: 1px 1px 0px rgba(0,0,0,0.5);
+    box-shadow: inset -2px -2px 0px rgba(0,0,0,0.2);
+}
+
+::-webkit-scrollbar {
+    width: 10px;
+}
+::-webkit-scrollbar-track {
+    background: #333;
+}
+::-webkit-scrollbar-thumb {
+    background: #ffcb05;
+    border: 2px solid #333;
+}
+
+/* --- ADAPTACIÓN MÓVIL AÑADIDA AL FINAL --- */
+@media (max-width: 900px) {
+    .rejilla-pokemon { grid-template-columns: repeat(2, 1fr); }
+}
+@media (max-width: 600px) {
+    .rejilla-pokemon { grid-template-columns: 1fr; }
+    .tablero-blanco { padding: 15px; }
+}
