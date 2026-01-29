@@ -17,10 +17,10 @@ Características Principales
 - Las imágenes las he sacado directamente de la API oficial de Pokémon (PokeAPI).
 
 Estructura de Archivos
-- `index.html`: Punto de entrada con mensaje de bienvenida.
-- `PokedexRegional.html`: Pokedex regional funcional.
-- `style.css`: Estilos de la página de inicio.
-- `StylePokedex.css`: Hoja de estilos principal con la lógica visual de la Pokédex y sus tipos.
+index.html: Punto de entrada con mensaje de bienvenida.
+PokedexRegional.html: Pokedex regional funcional.
+style.css: Estilos de la página de inicio.
+StylePokedex.css: Hoja de estilos principal con la lógica visual de la Pokédex y sus tipos.
 
 ## Visualización
 ParPara visualizar el proyecto correctamente, asegúrese de mantener todos los archivos en la misma carpeta raíz y abrir `index.html` y tener internet si no la API no se mostrara.
